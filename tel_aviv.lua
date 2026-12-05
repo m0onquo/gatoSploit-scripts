@@ -5,11 +5,11 @@ local CoreGui = game:GetService("CoreGui")
 local LocalPlayer = Players.LocalPlayer
 local Camera = workspace.CurrentCamera
 
--- Clean up previous instance + connections if re-executed
+--[[ Clean up previous instance + connections if re-executed
 if type(gato.__tel_cleanup) == "function" then
 pcall(gato.__tel_cleanup)
 gato.__tel_cleanup = nil
-end
+end -]]
 local old = CoreGui:FindFirstChild("GatoMagnetUI")
 if old then old:Destroy() end
 
